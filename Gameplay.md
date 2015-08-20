@@ -5,7 +5,7 @@ Each player is also supplied sets of red and white counters that act as a visual
 
 Each player must place their 5 ships along their game board, making sure not to let any ships overlap, and to only place them horizontally or vertically. Neither player may look at where their opponent's ships were placed, or they will be disqualified.
 
-##**Gameplay**:##
+##**Gameplay:**##
 Each player takes in turns to guess coordinates on the board of where they think their opponent has placed their ships, the opponent must declare whether or not one of their ships has been hit. If the result was a miss, the player/opponent must mark on their boards with a white counter the coordinate that was missed. If the result was a hit they must do the same with a red counter, however the player that guessed may now take another turn. Upon destruction of all sections of a ship, the owner must state that their ship was sunk.
 
 ##**Win Conditions:**##
