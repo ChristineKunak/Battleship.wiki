@@ -1,5 +1,9 @@
 # Game Screens and Flow
 
+## game flow
+[[images/battleshipflow.PNG]]
+
+## game screens
 [[images/battleship2.PNG]]
 
 [[images/battleship3.PNG]]
