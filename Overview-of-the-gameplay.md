@@ -9,4 +9,4 @@ The game was initially developed on a physical board. However, eventually it was
 The board is styled in the form of a grid with arcade environment to it. 
 
 **Audio Style**  
-The computer voice is clear and loud. Variety of sounds play during a particular event such as - hitting a ship plays an explosion sound, missing a ship plays an alarm sound and winning the game plays joyful music.
+The computer voice is clear and loud. Variety of sounds play during a particular event such as - hitting a ship plays an explosion sound, missing a ship plays an alarm sound and winning the game plays drum music.
