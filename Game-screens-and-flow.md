@@ -1,7 +1,7 @@
 # Game Screens and Flow
 
 ## game flow 
-[[images/battleshipflow1.png]]
+[[images/battleshipflow.png]]
 
 ## game screens
 [[images/battleship2.PNG]]
