@@ -6,4 +6,4 @@ Finally the images to display whether or not the player has hit or miss. This ca
 
 ##**Sounds**##
 Sounds are entirely optional, however they help to complete the game experience.
-Not many sounds should be required, a sound that plays when a player hits/misses (such as a splash or explosion) along with appropriate background music for the player to listen to.
+Not many sounds should be required, a sound that plays when a player hits/misses (such as a splash or explosion) along with appropriate background music for the player to listen to, would only be necessary.
