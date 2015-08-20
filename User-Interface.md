@@ -17,7 +17,7 @@ Counter attack by opponent
 In this image, an explosion is seen and heard on the user's board caused by the opponent's attack on that particular ship. Once the target is hit, the damaged square color turns to orange. Also, an human animation appears with sinking sound informing the sinking of the ship.
 
 Hit screen   
-Here, the opponent takes his turn to attack the user. Thus, changing the color of the attacked square. Again, the same sound is heard by the user.
+Here, the user takes his turn to attack the opponent. Thus, changing the color of the attacked square. Again, the same sound is heard by the user.
 
 
  
