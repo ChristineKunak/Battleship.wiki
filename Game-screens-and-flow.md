@@ -1,6 +1,6 @@
 # Game Screens and Flow
 
-## game flow
+## game flow 
 [[images/battleshipflow.png]]
 
 ## game screens
