@@ -14,10 +14,10 @@ Attack screen
 Here, user selects one of the squares from the opponent's board to attack. This creates a massive sound of bombing empty waters. Also, it changes the color of the square attacked in order for the user to locate already attacked squares. If still pressed, a human animation appears to remind the user of previously attacked location.
 
 Counter attack by opponent  
-Here, the opponent takes his turn to attack the user. Thus, changing the color of the attacked square. Again, the same sound is heard by the user.
-
-Hit screen
 In this image, an explosion is seen and heard on the user's board caused by the opponent's attack on that particular ship. Once the target is hit, the damaged square color turns to orange. Also, an human animation appears with sinking sound informing the sinking of the ship.
+
+Hit screen   
+Here, the opponent takes his turn to attack the user. Thus, changing the color of the attacked square. Again, the same sound is heard by the user.
 
 
  
